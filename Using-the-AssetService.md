@@ -1,4 +1,3 @@
-#Using the AssetService
 ##Getting an instance
 
 To get an instance of the AssetService use the service locator interface
