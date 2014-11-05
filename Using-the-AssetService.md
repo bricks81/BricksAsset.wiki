@@ -21,12 +21,10 @@ Remove assets given by modules
 
 On publishing less, scss or sass will be compiled to css files if the support is enabled.
 
-    $modules = array('YourModule');
-    $as->publish($modules);
+    $as->publish('YourModule');
 
 ### Optimizing Assets
 
 The optimization creates minified files
 
-    $modules = array('YourModule');
-    $as->optimize($modules);
+    $as->optimize('YourModule');
