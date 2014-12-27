@@ -1,4 +1,4 @@
-Using assets from a package that not support zf2 module manager you can use the configuration to point to the directory where the files a located. Have a look for the module name. No back-/slash allowed here. The module name mustn't conflict with an existing module.
+Using assets from a package that not support zf2 module manager you can use the configuration to point to the directory where the files a located. Have a look for the module name. No back-/slash allowed here. The module name mustn't conflict with an existing module name.
 
     // ... Inside your Application module config
 	'Bricks' => array(
