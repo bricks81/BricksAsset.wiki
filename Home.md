@@ -1,4 +1,1 @@
-Welcome to the BricksAsset wiki!
-
-UML overview:
-![Classdiagram] (https://raw.githubusercontent.com/bricks81/BricksAsset/master/doc/BricksAsset.png)
+Here you can find the external [Wiki](http://bricks-cms.org/wiki)
